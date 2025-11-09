@@ -1,0 +1,5 @@
+{
+  "name": "Seguimiento de Asistencia Estudiantil",
+  "description": "Una aplicación para que los coordinadores escolares realicen un seguimiento de la asistencia de los estudiantes, identifiquen a los estudiantes en riesgo debido al alto ausentismo e inicien protocolos de seguimiento. Los datos se guardan localmente en el navegador.",
+  "requestFramePermissions": []
+}
